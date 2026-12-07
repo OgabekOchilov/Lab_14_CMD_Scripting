@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="FileScan - File Chooser" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="FileScan" />
+    <module name="Lab_14_CMD_Scripting" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

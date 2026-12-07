@@ -1,0 +1,2 @@
+Java reads files.
+Scripts save time.

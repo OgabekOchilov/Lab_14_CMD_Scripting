@@ -1,0 +1,3 @@
+Bring a notebook.
+Check the file name before you run the lab.
+Save a copy when you finish.
